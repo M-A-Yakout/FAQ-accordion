@@ -1,0 +1,82 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Atkinson Hyperlegible Mono", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 403;
+    font-style: normal;
+    background: hsl(275, 100%, 97%);
+    font-size: 16px;
+}
+
+
+.card {
+    display: flex;
+    flex-direction: column;
+    border: none;
+    margin: -160px 35%;
+    border-radius: 20px;
+    background: hsl(0, 100%, 100%);
+    position: relative;
+    width: 30%;
+    color: hsl(292, 42%, 14%);
+}
+
+
+.header {
+    display: flex;
+    gap: 10px;
+    margin-left: 40px;
+
+}
+
+.qr {
+    display: flex;
+    gap: 50px;
+    margin-left: 30px;
+    flex-direction: column;
+}
+
+.qr .item {
+    display: flex;
+    justify-content: space-between;
+    margin-right: 30px;
+}
+
+img {
+    cursor: pointer;
+    pointer-events: auto;
+}
+
+.item:hover {
+    color: hsl(292, 100%, 45%);
+    cursor: pointer;
+}
+
+hr {
+    width: 20vw;
+    display: block;
+}
+
+#answer1,
+#answer2,
+#answer3,
+#answer4 {
+    display: none;
+    color: hsl(292, 16%, 49%);
+}
+
+@media (max-width: 768px) {
+    .card {
+        width: 80%;
+        margin: -160px 10%;
+    }
+
+    hr {
+        width: 100%;
+    }
+}
